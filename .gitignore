@@ -72,3 +72,9 @@ desktop.ini
 
 # Generated reports
 reports/
+
+# Frontend generated files
+frontend/__pycache__/
+frontend/*.pyc
+frontend/app.py.backup
+frontend/.env
