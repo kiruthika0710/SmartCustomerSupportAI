@@ -1,0 +1,12 @@
+
+ticket_id,priority,sla_target_hours,elapsed_hours,paused_hours,team_workload,reopen_count,issue_complexity_score,ticket_text
+SLA-2001,Urgent,4,3.7,0,95,2,9,"Critical login system failure affecting customers"
+SLA-2002,High,12,7,0,70,1,6,"Payment transaction is failing"
+SLA-2003,Medium,24,5,0,35,0,3,"Question about invoice details"
+SLA-2004,Low,72,10,0,20,0,2,"Request for product information"
+SLA-2005,High,8,8.5,0,85,3,8,"Technical issue has not been resolved"
+SLA-2006,Medium,24,18,2,80,2,7,"Database report generation is delayed"
+SLA-2007,Urgent,4,1,0,40,0,8,"Emergency system outage"
+SLA-2008,Low,48,5,0,15,0,1,"Question about account settings"
+SLA-2009,High,12,10,1,90,2,8,"Customer unable to complete payment"
+SLA-2010,Medium,24,12,0,50,1,5,"Request for assistance with data export"

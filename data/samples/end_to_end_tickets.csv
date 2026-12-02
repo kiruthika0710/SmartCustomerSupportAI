@@ -1,0 +1,11 @@
+ticket_id,ticket_text,priority,customer_type,sla_target_hours,elapsed_hours,paused_hours,team_workload,reopen_count,issue_complexity_score,sla_risk_level
+E2E-3001,Production API server crashed. All customers cannot access the application.,Urgent,Enterprise,4,3.7,0,95,2,9,Critical
+E2E-3002,Payment failed and the transaction amount was deducted from my account.,High,Premium,12,7.0,0,70,1,6,High
+E2E-3003,Unable to login because my account password is locked.,Medium,Standard,24,5.0,0,35,0,3,Low
+E2E-3004,Dashboard report is displaying incorrect data and analytics.,High,Standard,12,8.0,0,65,1,7,High
+E2E-3005,I need information about subscription plans and available features.,Low,Standard,72,10.0,0,20,0,2,Low
+E2E-3006,Security vulnerability and unauthorized access to enterprise account.,Urgent,Enterprise,4,3.2,0,90,3,10,Critical
+E2E-3007,Application connection to database is failing with timeout errors.,Medium,Standard,24,9.0,1,45,0,5,Medium
+E2E-3008,My refund has not been processed after the purchase.,High,Premium,12,8.5,0,80,2,8,High
+E2E-3009,Please help me understand how to use the support application.,Low,Standard,72,8.0,0,25,0,2,Low
+E2E-3010,Unable to export analytics data to CSV report.,Medium,Standard,24,7.0,0,40,0,4,Low

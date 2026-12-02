@@ -1,0 +1,70 @@
+﻿# Git
+.git
+.gitignore
+
+# Python virtual environments
+.venv
+venv
+env
+
+# Python cache
+__pycache__
+**/__pycache__
+*.pyc
+*.pyo
+
+# Testing and coverage
+.pytest_cache
+.coverage
+htmlcov
+coverage.xml
+
+# IDE
+.vscode
+.idea
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+monitoring_error.txt
+
+# Raw and processed datasets
+data/*
+!data/processed/
+data/processed/*
+!data/processed/model_ready/
+data/processed/model_ready/*
+!data/processed/model_ready/feature_names.csv
+
+# Prediction output
+data/predictions
+
+# Model exclusions (keep only required inference artifacts)
+models/*
+!models/registry/
+!models/preprocessing/
+models/registry/*
+!models/registry/priority_model/
+models/registry/priority_model/*
+!models/registry/priority_model/**
+models/preprocessing/*
+!models/preprocessing/**
+
+# Development assets
+notebooks
+tests
+scripts
+app
+reports
+
+# Documentation not needed inside image
+docs
+
+# OS files
+Thumbs.db
+.DS_Store

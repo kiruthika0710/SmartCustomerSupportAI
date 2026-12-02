@@ -17,6 +17,7 @@ nltk
 fastapi
 uvicorn[standard]
 pydantic
+pydantic-settings
 
 # Database
 sqlalchemy
@@ -28,3 +29,5 @@ streamlit
 # Testing
 pytest
 httpx
+
+datasets

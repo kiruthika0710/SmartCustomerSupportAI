@@ -1,0 +1,11 @@
+ticket_id,priority,sla_risk_level,customer_type,ticket_text
+ROUTE-1001,Urgent,Critical,Enterprise,Production server crashed and the API is unavailable for all users
+ROUTE-1002,High,High,Premium,Payment transaction failed but money was deducted from my credit card
+ROUTE-1003,Medium,Low,Standard,I cannot login to my account because my password is locked
+ROUTE-1004,High,Medium,Standard,Dashboard report is showing incorrect analytics and data
+ROUTE-1005,Low,Low,Standard,Can you provide information about your subscription plans?
+ROUTE-1006,Urgent,High,Enterprise,Critical security issue and unauthorized account access
+ROUTE-1007,Medium,Medium,Standard,Application has a timeout when connecting to database
+ROUTE-1008,High,High,Premium,Refund has not been processed after my purchase
+ROUTE-1009,Low,Low,Standard,I need help understanding how to use this service
+ROUTE-1010,Medium,Low,Standard,Please help me export the data report into CSV format

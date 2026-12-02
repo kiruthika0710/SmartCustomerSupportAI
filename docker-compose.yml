@@ -1,0 +1,72 @@
+services:
+
+  # -----------------------------------------------
+  # POSTGRESQL DATABASE
+  # -----------------------------------------------
+  postgres:
+    image: postgres:18
+    container_name: smart_customer_support_db
+
+    environment:
+      POSTGRES_DB: smart_customer_support
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in .env}
+
+    ports:
+      - "5434:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d smart_customer_support"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+    restart: unless-stopped
+
+  # -----------------------------------------------
+  # FASTAPI APPLICATION
+  # -----------------------------------------------
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: smart_customer_support_api
+
+    environment:
+      APP_ENVIRONMENT: development
+      API_HOST: 0.0.0.0
+      API_PORT: 8000
+      API_KEY_ADMIN: ${API_KEY_ADMIN:?API_KEY_ADMIN must be set in .env}
+      API_KEY_AGENT: ${API_KEY_AGENT:?API_KEY_AGENT must be set in .env}
+      API_KEY_ANALYST: ${API_KEY_ANALYST:?API_KEY_ANALYST must be set in .env}
+      DATABASE_URL: postgresql+psycopg://postgres:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in .env}@postgres:5432/smart_customer_support
+
+    ports:
+      - "8001:8000"
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+    restart: unless-stopped
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/live', timeout=5)"
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+# -----------------------------------------------
+# PERSISTENT DATABASE STORAGE
+# -----------------------------------------------
+volumes:
+  postgres_data:

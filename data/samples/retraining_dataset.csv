@@ -1,0 +1,9 @@
+ticket_text,customer_type,ticket_channel,priority
+Payment transaction failed,Premium,Email,High
+Cannot login to account,Standard,Web,Medium
+Server crash production application,Enterprise,Phone,Urgent
+Need refund for subscription,Premium,Chat,High
+General information request,Standard,Email,Low
+Dashboard report is incorrect,Enterprise,Web,High
+Password reset request,Standard,Chat,Low
+Urgent API outage affects customers,Enterprise,Phone,Urgent

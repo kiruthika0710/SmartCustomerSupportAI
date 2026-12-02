@@ -1,4 +1,4 @@
-# Python virtual environments
+﻿# Python virtual environments
 .venv/
 venv/
 env/
@@ -12,44 +12,63 @@ __pycache__/
 .pytest_cache/
 .coverage
 htmlcov/
+coverage.xml
 
-# Jupyter Notebook
+# Jupyter
 .ipynb_checkpoints/
 
-# Environment variables and secrets
+# Environment files and secrets
 .env
 .env.*
 !.env.example
+secrets/
 
-# Local database files
+# Local databases
 *.db
 *.sqlite
 *.sqlite3
 
-# Raw and processed datasets
+# Raw datasets (keep documentation and download utility)
 data/raw/*
-data/processed/*
-
-# Keep folder documentation if added
 !data/raw/README.md
-!data/processed/README.md
+!data/raw/download_dataset.py
 
-# Model artifacts (may be large)
+# Processed datasets (keep feature schema only)
+data/processed/*
+!data/processed/model_ready/
+data/processed/model_ready/*
+!data/processed/model_ready/feature_names.csv
+
+# Generated feedback and prediction data
+data/feedback/
+data/predictions/
+
+# Generated monitoring samples
+data/samples/monitoring_current.csv
+data/samples/monitoring_reference.csv
+
+# Model artifacts (restore separately when required)
 models/*
 !models/README.md
 
-# Logs
-*.log
+# Logs and diagnostics
 logs/
+*.log
+monitoring_error.txt
 
-# VS Code local settings
+# IDE and OS files
 .vscode/
-
-# OS files
+.idea/
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Temporary files
+# Temporary and backup files
 *.tmp
 *.temp
+*_backup*
+*.backup*
+*.bak
+
+# Generated reports
+reports/

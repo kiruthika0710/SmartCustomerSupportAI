@@ -1,0 +1,7 @@
+
+ticket_id,ticket_text,created_at,customer_type,ticket_channel,customer_age,customer_tenure_months,customer_satisfaction_score,issue_complexity_score,previous_tickets,reopen_count,paused_hours,sla_target_hours
+NEW-1001,"URGENT! The entire login system is down. I cannot access my account and need immediate assistance.",2026-11-28 09:30:00,Premium,Email,35,24,4,8,5,1,0,4
+NEW-1002,"I have a question regarding my recent invoice and payment transaction.",2026-11-28 11:15:00,Regular,Web,28,12,3,3,2,0,0,24
+NEW-1003,"Please help me export a report from the database. The report generation is showing an error.",2026-11-28 14:00:00,Regular,Chat,42,36,4,6,8,2,0,12
+NEW-1004,"I cannot reset my password and my account is locked.",2026-11-28 16:45:00,Premium,Email,30,18,2,5,3,1,0,8
+NEW-1005,"I would like information about the available features in the application.",2026-11-28 18:00:00,Regular,Web,25,6,5,1,1,0,0,48

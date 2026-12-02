@@ -1,0 +1,9 @@
+ticket_id,ticket_text,predicted_priority,predicted_team,prediction_confidence
+FB-4001,Server is completely down for all customers,High,Technical Support,0.87
+FB-4002,Payment failed but money was deducted,Medium,Billing & Payments,0.72
+FB-4003,Cannot reset password and login,Low,Account & Access,0.91
+FB-4004,Dashboard analytics are incorrect,Medium,Data & Reporting,0.68
+FB-4005,Request for subscription information,Low,General Support,0.95
+FB-4006,Security breach affecting enterprise customers,High,Technical Support,0.81
+FB-4007,Refund has not arrived,Medium,Billing & Payments,0.76
+FB-4008,Application crashes after update,High,Technical Support,0.89
