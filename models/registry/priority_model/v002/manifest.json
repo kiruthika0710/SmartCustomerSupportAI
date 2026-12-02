@@ -1,0 +1,15 @@
+{
+    "manifest_version": "1.0",
+    "model_name": "smart_customer_support_priority_model",
+    "model_version": "v002",
+    "created_at": "2026-12-01T15:55:55.227555+00:00",
+    "artifact": {
+        "filename": "model.joblib",
+        "size_mb": 76.8166,
+        "sha256": "4c7e6cf3d698a462f4c2b8b51f60b207a133d1cd8f46230b76884a142653cddb"
+    },
+    "metadata_file": "model_metadata.json",
+    "model_type": "RandomForestClassifier",
+    "feature_count": 30,
+    "status": "REGISTERED"
+}

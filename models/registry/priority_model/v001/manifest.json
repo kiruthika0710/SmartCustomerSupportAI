@@ -1,0 +1,15 @@
+{
+    "manifest_version": "1.0",
+    "model_name": "smart_customer_support_priority_model",
+    "model_version": "v001",
+    "created_at": "2026-11-28T14:42:59.221047+00:00",
+    "artifact": {
+        "filename": "model.joblib",
+        "size_mb": 0.0018,
+        "sha256": "e4d502e5b1cbf53f31ad662f881cdff224f61d521a3676631124c361237f7c77"
+    },
+    "metadata_file": "model_metadata.json",
+    "model_type": "LogisticRegression",
+    "feature_count": 30,
+    "status": "REGISTERED"
+}

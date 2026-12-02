@@ -47,9 +47,13 @@ data/predictions/
 data/samples/monitoring_current.csv
 data/samples/monitoring_reference.csv
 
-# Model artifacts (restore separately when required)
+# Model artifacts required for Docker deployment
 models/*
 !models/README.md
+!models/registry/
+!models/registry/**
+!models/preprocessing/
+!models/preprocessing/**
 
 # Logs and diagnostics
 logs/

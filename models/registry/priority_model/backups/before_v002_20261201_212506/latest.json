@@ -1,0 +1,8 @@
+{
+    "model_name": "smart_customer_support_priority_model",
+    "latest_version": "v001",
+    "model_status": "REGISTERED",
+    "artifact_path": "C:\\SmartCustomerSupportAI\\models\\registry\\priority_model\\v001\\model.joblib",
+    "artifact_sha256": "e4d502e5b1cbf53f31ad662f881cdff224f61d521a3676631124c361237f7c77",
+    "updated_at_utc": "2026-11-28T14:42:59.266524+00:00"
+}
