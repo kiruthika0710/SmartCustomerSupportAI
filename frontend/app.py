@@ -1,4 +1,4 @@
-﻿import os
+import os
 from datetime import datetime
 import pandas as pd
 import streamlit as st
@@ -50,18 +50,35 @@ with st.sidebar:
     )
     st.divider()
     st.markdown("### Backend connection")
+
+    # Read Streamlit Cloud secrets when configured; otherwise use local environment variables.
+    try:
+        default_api_url = st.secrets.get(
+            "API_BASE_URL",
+            os.getenv("API_BASE_URL", "http://localhost:8001")
+        )
+        default_api_key = st.secrets.get(
+            "API_KEY",
+            os.getenv("API_KEY", "")
+        )
+    except Exception:
+        default_api_url = os.getenv("API_BASE_URL", "http://localhost:8001")
+        default_api_key = os.getenv("API_KEY", "")
+
     api_url = st.text_input(
         "API base URL",
-        value=os.getenv("API_BASE_URL", "http://localhost:8001"),
-        help="Local Docker backend default: http://localhost:8001",
+        value=default_api_url,
+        help="Backend API address"
     )
+
     api_key = st.text_input(
         "X-API-Key",
         type="password",
-        value=os.getenv("API_KEY", ""),
+        value=default_api_key,
         key="admin_api_key_input_v2",
-        help="Enter the API key configured for your local backend. It is not displayed or saved by this app.",
+        help="Enter your backend API key. It is not displayed or saved by this app."
     )
+
     st.caption("Use an ADMIN or SUPPORT_AGENT key for all prediction features.")
     connected_client = APIClient(api_url, api_key) if api_url.strip() and api_key else None
     if connected_client:
